@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Student Registration Form</h1>
+
+        <form id="studentForm" novalidate>
+
+            <!-- Roll Number -->
+            <div class="form-row">
+                <label for="rollNo">Roll no. :</label>
+
+                <div>
+                    <input type="text" id="rollNo" name="rollNo">
+                    <span class="error" id="rollNoError"></span>
+                </div>
+            </div>
+
+            <!-- Student Name -->
+            <div class="form-row">
+                <label>Student name :</label>
+
+                <div class="name-container">
+
+                    <div>
+                        <input
+                            type="text"
+                            id="firstName"
+                            placeholder="First Name"
+                        >
+                        <span class="error" id="firstNameError"></span>
+                    </div>
+
+                    <div>
+                        <input
+                            type="text"
+                            id="lastName"
+                            placeholder="Last Name"
+                        >
+                        <span class="error" id="lastNameError"></span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Father's Name -->
+            <div class="form-row">
+                <label for="fatherName">Father's name :</label>
+
+                <div>
+                    <input type="text" id="fatherName">
+                    <span class="error" id="fatherNameError"></span>
+                </div>
+            </div>
+
+            <!-- Date of Birth -->
+            <div class="form-row">
+                <label for="dob">Date of birth :</label>
+
+                <div class="dob-container">
+                    <input type="date" id="dob">
+
+                    <span class="date-format">
+                        (DD-MM-YYYY)
+                    </span>
+
+                    <span class="error" id="dobError"></span>
+                </div>
+            </div>
+
+            <!-- Mobile -->
+            <div class="form-row">
+                <label for="mobile">Mobile no. :</label>
+
+                <div class="mobile-container">
+
+                    <select id="countryCode">
+                        <option value="+91">+91</option>
+                    </select>
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        maxlength="10"
+                    >
+
+                    <span class="error" id="mobileError"></span>
+
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-row">
+                <label for="email">Email id :</label>
+
+                <div>
+                    <input type="email" id="email">
+                    <span class="error" id="emailError"></span>
+                </div>
+            </div>
+
+            <!-- Password -->
+            <div class="form-row">
+                <label for="password">Password :</label>
+
+                <div>
+                    <input type="password" id="password">
+                    <span class="error" id="passwordError"></span>
+                </div>
+            </div>
+
+            <!-- Gender -->
+            <div class="form-row">
+                <label>Gender :</label>
+
+                <div class="options">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Male"
+                        >
+                        Male
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Female"
+                        >
+                        Female
+                    </label>
+
+                </div>
+
+                <span class="error" id="genderError"></span>
+            </div>
+
+            <!-- Department -->
+            <div class="form-row">
+                <label>Department :</label>
+
+                <div class="options">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="department"
+                            value="CSE"
+                        >
+                        CSE
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="department"
+                            value="IT"
+                        >
+                        IT
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="department"
+                            value="ECE"
+                        >
+                        ECE
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="department"
+                            value="Civil"
+                        >
+                        Civil
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="department"
+                            value="Mech"
+                        >
+                        Mech
+                    </label>
+
+                </div>
+
+                <span class="error" id="departmentError"></span>
+            </div>
+
+            <!-- Course -->
+            <div class="form-row">
+                <label for="course">Course :</label>
+
+                <div>
+
+                    <select id="course">
+
+                        <option value="">
+                            -------- Select Current Course --------
+                        </option>
+
+                        <option value="B.E CSE">
+                            B.E CSE
+                        </option>
+
+                        <option value="B.E IT">
+                            B.E IT
+                        </option>
+
+                        <option value="B.E ECE">
+                            B.E ECE
+                        </option>
+
+                        <option value="B.E Civil">
+                            B.E Civil
+                        </option>
+
+                        <option value="B.E Mechanical">
+                            B.E Mechanical
+                        </option>
+
+                        <option value="B.Tech">
+                            B.Tech
+                        </option>
+
+                    </select>
+
+                    <span class="error" id="courseError"></span>
+
+                </div>
+            </div>
+
+            <!-- Student Photo -->
+            <div class="form-row">
+                <label for="studentPhoto">Student photo :</label>
+
+                <div>
+
+                    <input
+                        type="file"
+                        id="studentPhoto"
+                        accept="image/jpeg,image/png"
+                    >
+
+                    <span class="error" id="photoError"></span>
+
+                </div>
+            </div>
+
+            <!-- City -->
+            <div class="form-row">
+                <label for="city">City :</label>
+
+                <div>
+
+                    <input type="text" id="city">
+
+                    <span class="error" id="cityError"></span>
+
+                </div>
+            </div>
+
+            <!-- Address -->
+            <div class="form-row address-row">
+
+                <label for="address">Address :</label>
+
+                <div>
+
+                    <textarea
+                        id="address"
+                        rows="4"
+                    ></textarea>
+
+                    <span class="error" id="addressError"></span>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-container">
+
+                <button type="submit">
+                    Register
+                </button>
+
+                <button
+                    type="reset"
+                    id="resetButton"
+                >
+                    Reset
+                </button>
+
+            </div>
+
+            <!-- Success Message -->
+            <div
+                id="successMessage"
+                class="success-message"
+            ></div>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

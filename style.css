@@ -1,0 +1,337 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+
+    background-color: #f1f3f4;
+
+    font-family: "Times New Roman", serif;
+
+    color: #222;
+}
+
+/* Main form */
+
+.form-container {
+
+    width: 560px;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    padding: 22px 30px 25px;
+
+    background-color: #ffe4e0;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+
+h1 {
+
+    margin: 0 0 25px;
+
+    text-align: center;
+
+    font-size: 25px;
+
+    font-weight: bold;
+}
+
+/* Form rows */
+
+.form-row {
+
+    display: grid;
+
+    grid-template-columns: 135px 1fr;
+
+    gap: 12px;
+
+    margin-bottom: 9px;
+
+    position: relative;
+}
+
+.form-row > label:first-child {
+
+    padding-top: 5px;
+
+    font-size: 14px;
+}
+
+/* Inputs */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+
+    width: 100%;
+
+    border: 1px solid #aaa;
+
+    border-radius: 2px;
+
+    background-color: white;
+
+    padding: 5px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select {
+
+    height: 26px;
+}
+
+/* Student name */
+
+.name-container {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 6px;
+}
+
+.name-container input {
+
+    width: 100%;
+}
+
+/* Date */
+
+.dob-container {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    flex-wrap: wrap;
+}
+
+.dob-container input {
+
+    width: 135px;
+}
+
+.date-format {
+
+    font-size: 13px;
+
+    font-style: italic;
+}
+
+/* Mobile */
+
+.mobile-container {
+
+    display: grid;
+
+    grid-template-columns: 45px 1fr;
+
+    gap: 5px;
+}
+
+.mobile-container select {
+
+    width: 45px;
+
+    padding: 2px;
+}
+
+/* Radio and checkbox */
+
+.options {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding-top: 5px;
+
+    font-size: 13px;
+}
+
+.options label {
+
+    white-space: nowrap;
+}
+
+.options input {
+
+    margin-right: 3px;
+
+    vertical-align: middle;
+}
+
+/* File */
+
+input[type="file"] {
+
+    width: 100%;
+
+    height: 26px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+}
+
+/* Course */
+
+#course {
+
+    width: 100%;
+}
+
+/* Address */
+
+textarea {
+
+    height: 70px;
+
+    resize: none;
+}
+
+/* Error messages */
+
+.error {
+
+    display: block;
+
+    min-height: 0;
+
+    margin-top: 2px;
+
+    color: #d00000;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+}
+
+/* Valid input */
+
+.valid {
+
+    border: 1px solid #2e7d32 !important;
+}
+
+/* Invalid input */
+
+.invalid {
+
+    border: 1px solid #d00000 !important;
+
+    background-color: #fff5f5 !important;
+}
+
+/* Buttons */
+
+.button-container {
+
+    text-align: center;
+
+    margin-top: 13px;
+}
+
+button {
+
+    padding: 4px 10px;
+
+    margin: 0 3px;
+
+    border: 1px solid #aaa;
+
+    border-radius: 2px;
+
+    background-color: #eeeeee;
+
+    font-family: "Times New Roman", serif;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+button:hover {
+
+    background-color: #dddddd;
+}
+
+/* Success */
+
+.success-message {
+
+    margin-top: 10px;
+
+    text-align: center;
+
+    color: #1b5e20;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    min-height: 15px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    .form-container {
+
+        width: 100%;
+
+        padding: 20px 15px;
+    }
+
+    h1 {
+
+        font-size: 22px;
+    }
+
+    .form-row {
+
+        grid-template-columns: 105px 1fr;
+
+        gap: 7px;
+    }
+
+    .name-container {
+
+        grid-template-columns: 1fr;
+    }
+}
